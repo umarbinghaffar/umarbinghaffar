@@ -21,7 +21,7 @@
 
 - 📫 How to reach me **umararjamali@gmail.com**
 
-- 📄 Know about my experiences [I Have worked in WHO (world health Orgnization) as Supervisor](I Have worked in WHO (world health Orgnization) as Supervisor)
+- 📄 Know about my experiences [I Have worked in WHO (world health Orgnization) as Supervisor]
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
