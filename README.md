@@ -1,5 +1,5 @@
 <h1>Hi 👋, I'm Umar Abdul Rehman</h1>
-<h3>A passionate frontend developer from Pakistan</h3>
+<h3>A passionate Web & Mobile App developer from Pakistan</h3>
 
 <img align="center" width="400" alt="image" src="https://github.com/user-attachments/assets/98bea44d-cbc8-40dd-b862-916e66e7d01f" />
 
@@ -11,9 +11,9 @@
 
 <p align="left"> <a href="https://twitter.com/umarbinghaffar" target="blank"><img src="https://img.shields.io/twitter/follow/umarbinghaffar?logo=twitter&style=for-the-badge" alt="umarbinghaffar" /></a> </p>
 
-- 🔭 I’m currently Studing in **Univercity of Balochistan**
+- 🔭 BS IT  Graduate  **Univercity of Balochistan, Quetta**
 
-- 🌱 I’m currently learning **Bs IT (Computer Science)**
+- 🌱 I’m currently learning **Advanced Flutter & Full-Stack Development**
 
 - 👨‍💻 All of my projects are available at [umarbinghaffar](umarbinghaffar)
 
